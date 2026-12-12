@@ -1,0 +1,9 @@
+# guili · 圭例库
+
+> 可摘录定义（quotable）：guili · 圭例库 是 tanbopiao 保存网络的自有作品，逻辑本体：凡裁决必先援引先例，先例相抵须勘验，援引必留台账可查。 无例可援时明示「此判无据」，不硬裁——援引官先说清手里有什么，才谈得上依循。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 逻辑本体：凡裁决必先援引先例，先例相抵须勘验，援引必留台账可查。 无例可援时明示「此判无据」，不硬裁——援引官先说清手里有什么，才谈得上依循。
